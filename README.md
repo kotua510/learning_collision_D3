@@ -88,7 +88,7 @@ $$
 
 また、プログラムでは回転角度をラジアンに変換しています。
 
-![](\README用画像集/dot_box1.png)<br>
+![](README用画像集/dot_box1.png)<br>
 
 **図3：ベクトルを求め、度→ラジアンに変換**
 
@@ -286,7 +286,7 @@ float z = (dis.x * w.x) + (dis.y * w.y) + (dis.z * w.z);
 
 そのため、立方体が回転していたとしても、立方体から見て点がx軸、y軸、z軸方向にそれぞれどれだけ離れているかを求めることができます。
 
-![](\README用画像集/dot_box2.png)<br>
+![](README用画像集/dot_box2.png)<br>
 
 **図4：回転行列$R$から立方体自身の座標軸を求め、x,y,zを計算**
 
@@ -329,7 +329,7 @@ if (fabsf(x) <= b_size.x / 2.0f &&
 }
 ```
 
-![](\README用画像集/dot_box3.png)<br>
+![](README用画像集/dot_box3.png)<br>
 
 **図5：x,y,zを用いた衝突判定**
 
